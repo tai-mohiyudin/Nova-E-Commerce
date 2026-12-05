@@ -43,8 +43,8 @@ export const GetProducts = async (req, res) => {
 
         res.status(500).json({
             status: false,
-            message: error.message
-        });
+            message: ` hyy ${error.message}`
+        })
 
     }
 };
