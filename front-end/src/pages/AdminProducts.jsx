@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-const BASE_URL = "http://localhost:8080/api/v1";
+const BASE_URL = "https://nova-e-commerce-91we.onrender.com/api/v1";
 
 export default function AdminProducts() {
   const user = JSON.parse(localStorage.getItem("user") || "{}");

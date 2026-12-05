@@ -7,7 +7,7 @@ const display = "font-['Bricolage_Grotesque',sans-serif] tracking-tight";
 const ring =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0E2A2B]";
 
-const BASE_URL = "http://localhost:8080/api/v1";
+const BASE_URL = "https://nova-e-commerce-91we.onrender.com/api/v1";
 
 function Orders() {
   const [orders, setOrders] = useState([]);

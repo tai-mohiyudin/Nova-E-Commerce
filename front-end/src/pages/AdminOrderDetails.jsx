@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 
-const API = "http://localhost:8080/api/v1";
+const API = "https://nova-e-commerce-91we.onrender.com/api/v1";
 
 export default function AdminOrderDetails() {
   const { id } = useParams();

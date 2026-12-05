@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
-const API = "http://localhost:8080/api/v1";
+const API = "https://nova-e-commerce-91we.onrender.com/api/v1";
 
 function loadRazorpayScript() {
   return new Promise((resolve) => {

@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 
 const steps = ["Processing", "Packed", "Shipped", "Delivered"];
-const BASE_URL = "http://localhost:8080/api/v1";
+const BASE_URL = "https://nova-e-commerce-91we.onrender.com/api/v1";
 
 function OrderDetails() {
   const { id } = useParams();
