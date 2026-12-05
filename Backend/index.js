@@ -26,7 +26,7 @@ const app = express();
 
 app.use(cors({
     origin: [
-        "https://nova-e-commerce-k9xc.vercel.app/"
+        "https://nova-e-commerce-k9xc.vercel.app"
     ],
     credentials: true
 }));
