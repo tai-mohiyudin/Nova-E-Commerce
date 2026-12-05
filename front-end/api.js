@@ -1,4 +1,4 @@
-const BASE_URL = "https://nova-e-commerce-y06g.onrender.com"
+const BASE_URL = "https://nova-e-commerce-y06g.onrender.com/api/v1"
 
 // catagory
 
