@@ -35,7 +35,7 @@ function Products() {
   useEffect(() => {
     const loadProducts = async () => {
       try {
-        setLoading(true);
+        
 
         const response = await getProducts();
 
