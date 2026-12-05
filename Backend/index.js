@@ -35,9 +35,10 @@ app.use(express.json());
 app.use('/api/v1', Routes);
 app.listen(process.env.PORT,()=>{
      console.log("Server Is Running");
-    
  })
 
+
+ 
 connectDB();
 
 export default app;
